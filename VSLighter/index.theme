@@ -1,0 +1,13 @@
+[Icon Theme]
+Name=VSLighter
+Comment=Visual Studio 2026 light icon theme
+Directories=icons,icons32
+Inherits=Default
+
+[icons]
+Size=16
+Type=Fixed
+
+[icons32]
+Size=32
+Type=Fixed
